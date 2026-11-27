@@ -1,0 +1,22 @@
+# solidmesh sample: L bracket, 40 x 30 x 25 mm, 4 mm walls
+# profile area 244 mm^2, extruded 30 mm: volume 7320 mm^3
+v 0 0 0
+v 40 0 0
+v 40 0 4
+v 4 0 4
+v 4 0 25
+v 0 0 25
+v 0 30 0
+v 40 30 0
+v 40 30 4
+v 4 30 4
+v 4 30 25
+v 0 30 25
+f 1 2 3 4 5 6
+f 7 12 11 10 9 8
+f 1 7 8 2
+f 2 8 9 3
+f 3 9 10 4
+f 4 10 11 5
+f 5 11 12 6
+f 6 12 7 1

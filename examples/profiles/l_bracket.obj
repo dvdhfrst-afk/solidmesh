@@ -1,0 +1,9 @@
+# solidmesh sample: L outline in the xy plane, as a closed polyline
+# area 244 mm^2
+v 0 0 0
+v 40 0 0
+v 40 4 0
+v 4 4 0
+v 4 25 0
+v 0 25 0
+l 1 2 3 4 5 6 1

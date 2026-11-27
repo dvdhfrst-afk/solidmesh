@@ -1,0 +1,86 @@
+solid cracked_cube
+  facet normal 0 0 -1
+    outer loop
+      vertex 0 0 0
+      vertex 0 20 0
+      vertex 20 20 0
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 0 0 0
+      vertex 20 20 0
+      vertex 20 0 0
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 0 0 20
+      vertex 20 0 20
+      vertex 20 20 20
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 0 0 20
+      vertex 20 20 20
+      vertex 0 20 20
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex 0 0 0
+      vertex 20 0 0
+      vertex 19.9999 0 19.9998
+    endloop
+  endfacet
+  facet normal 5.0000250000625005e-06 -0.9999999999875 0
+    outer loop
+      vertex 0 0 0
+      vertex 19.9999 0.0001 19.9998
+      vertex 0 0 19.9998
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0 20 0
+      vertex 0 20 19.9998
+      vertex 20.0001 20 19.9998
+    endloop
+  endfacet
+  facet normal 0 0.9999999999874998 -5.0000500004258506e-06
+    outer loop
+      vertex 0 20 0
+      vertex 20.0001 20.0001 19.9998
+      vertex 20 20 0
+    endloop
+  endfacet
+  facet normal -0.9999999999749998 4.9999999998749995e-06 -5.000050000375002e-06
+    outer loop
+      vertex 0 0 0
+      vertex -0.0001 0 19.9998
+      vertex 0 20 19.9998
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 0 0 0
+      vertex 0 20.0001 19.9998
+      vertex 0 20 0
+    endloop
+  endfacet
+  facet normal 0.9999999999874998 0 5.0000500004258506e-06
+    outer loop
+      vertex 20 0 0
+      vertex 20 20 0
+      vertex 19.9999 20 19.9998
+    endloop
+  endfacet
+  facet normal 0.9999999999875001 4.999975000050847e-06 0
+    outer loop
+      vertex 20 0 0
+      vertex 19.9999 20.0001 19.9998
+      vertex 20 0 19.9998
+    endloop
+  endfacet
+endsolid cracked_cube

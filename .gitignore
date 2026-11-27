@@ -1,0 +1,30 @@
+# build output
+build/
+out/
+target/
+dist/
+*.o
+*.d
+*.a
+
+# scratch output from the examples and tests
+examples/out/
+tests/tmp/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# coverage
+coverage/
+*.gcda
+*.gcno
+*.gcov
+htmlcov/
+
+# editors
+.vscode/
+.idea/
+*.swp

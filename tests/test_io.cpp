@@ -1,6 +1,7 @@
 // File formats: round trips through every format, format detection, parse
 // errors with line numbers, and vertex welding on import.
 #include <cstdio>
+#include <cstdint>
 #include <cstring>
 #include <filesystem>
 #include <fstream>

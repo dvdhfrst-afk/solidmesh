@@ -28,3 +28,9 @@ htmlcov/
 .vscode/
 .idea/
 *.swp
+
+# Tool and dependency folders
+node_modules/
+.pytest_cache/
+.mypy_cache/
+.next/
